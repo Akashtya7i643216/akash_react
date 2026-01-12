@@ -1,0 +1,232 @@
+/* Top Banner Styles */
+.top-banner {
+  background-color: var(--dark-navy);
+  color: white;
+  padding: 10px 0;
+  font-size: 13px;
+}
+
+.banner-text {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.banner-link {
+  color: var(--primary-orange);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: opacity 0.2s;
+}
+
+.banner-link:hover {
+  opacity: 0.8;
+}
+
+.banner-link .arrow {
+  font-size: 16px;
+}
+
+/* Header Styles */
+.header {
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-md) 0;
+  gap: var(--spacing-xl);
+}
+
+/* Logo Styles */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-svg {
+  height: 28px;
+  width: auto;
+}
+
+.logo-text-go {
+  font-family: var(--font-family);
+  font-size: 24px;
+  font-weight: 800;
+  fill: var(--primary-orange);
+}
+
+.logo-text-kwik {
+  font-family: var(--font-family);
+  font-size: 24px;
+  font-weight: 800;
+  fill: var(--dark-navy);
+}
+
+/* Desktop Navigation */
+.nav-desktop {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-dark);
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: var(--primary-orange);
+}
+
+.dropdown-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Header Actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.btn-signup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 20px;
+  background-color: var(--primary-orange);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: var(--radius-md);
+  transition: background-color 0.2s;
+}
+
+.btn-signup:hover {
+  background-color: var(--primary-orange-hover);
+}
+
+.btn-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: none;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-menu-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Mobile Navigation */
+.nav-mobile {
+  display: none;
+  background-color: var(--bg-white);
+  border-top: 1px solid var(--border-color);
+  padding: var(--spacing-md);
+}
+
+.nav-mobile-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.nav-mobile-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-md);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-dark);
+  border-radius: var(--radius-md);
+  transition: background-color 0.2s;
+}
+
+.nav-mobile-link:hover {
+  background-color: var(--bg-light);
+}
+
+.btn-signup-mobile {
+  width: 100%;
+  padding: var(--spacing-md);
+  background-color: var(--primary-orange);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  margin-top: var(--spacing-sm);
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .nav-list {
+    gap: var(--spacing-lg);
+  }
+  
+  .nav-link {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-banner {
+    font-size: 11px;
+  }
+  
+  .banner-text {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+  
+  .nav-desktop {
+    display: none;
+  }
+  
+  .btn-signup {
+    display: none;
+  }
+  
+  .mobile-menu-btn {
+    display: flex;
+  }
+  
+  .nav-mobile {
+    display: block;
+  }
+}

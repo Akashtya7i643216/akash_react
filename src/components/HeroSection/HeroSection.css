@@ -1,0 +1,246 @@
+/* Hero Section Styles */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* Hero Headline */
+.hero-headline {
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--dark-navy);
+  letter-spacing: -0.5px;
+}
+
+/* Brand Logos */
+.brand-logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.brand-logo {
+  padding: 10px 16px;
+  background-color: var(--bg-light);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.brand-logo:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.brand-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-dark);
+  white-space: nowrap;
+}
+
+/* Specific Brand Styling */
+.brand-plix .brand-name {
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: 2px;
+}
+
+.brand-levis .brand-name {
+  color: #c41230;
+  font-style: italic;
+}
+
+.brand-mivi .brand-name {
+  letter-spacing: 3px;
+}
+
+.brand-libas .brand-name {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.brand-boat .brand-name {
+  font-weight: 900;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  background: linear-gradient(135deg, #fff9ed 0%, #fff5e6 100%);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonial-card::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, rgba(245, 166, 35, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+/* Stats Section */
+.stats-section {
+  display: flex;
+  align-items: center;
+}
+
+.stats-circle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--spacing-lg);
+  background-color: white;
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  border: 3px solid var(--primary-orange);
+}
+
+.stats-number {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--primary-orange);
+  line-height: 1;
+}
+
+.stats-label {
+  font-size: 11px;
+  color: var(--text-gray);
+  margin-top: var(--spacing-xs);
+  line-height: 1.4;
+}
+
+/* Testimonial Content */
+.testimonial-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.testimonial-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-dark);
+}
+
+.testimonial-text strong {
+  color: var(--primary-orange);
+}
+
+/* Author Section */
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.author-logo {
+  padding: 10px 16px;
+  background-color: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.mivi-logo {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--dark-navy);
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.author-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.author-title {
+  font-size: 12px;
+  color: var(--text-gray);
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 40px;
+  }
+  
+  .stats-circle {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .stats-number {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 32px;
+    text-align: center;
+  }
+  
+  .brand-logos {
+    justify-content: center;
+  }
+  
+  .testimonial-card {
+    padding: var(--spacing-lg);
+  }
+  
+  .stats-circle {
+    width: 140px;
+    height: 140px;
+  }
+  
+  .stats-number {
+    font-size: 36px;
+  }
+  
+  .stats-label {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;
+  }
+  
+  .brand-logo {
+    padding: 8px 12px;
+    min-width: 70px;
+  }
+  
+  .brand-name {
+    font-size: 12px;
+  }
+}
